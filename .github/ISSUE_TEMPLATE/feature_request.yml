@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to Annotevo
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This request is public. Do not include private information."
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+    validations:
+      required: true
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Use case and benefits
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Suggested implementation (optional)
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Optional redacted screenshots
